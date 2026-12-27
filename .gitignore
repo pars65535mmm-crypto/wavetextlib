@@ -31,4 +31,4 @@ logs/
 
 *.txt
 !LICENSE.txt
-EOF
+README.md
