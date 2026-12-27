@@ -32,3 +32,6 @@ logs/
 *.txt
 !LICENSE.txt
 README.md
+CHANGELOG_WATELIB.md
+.gitattributes
+.gitignore
